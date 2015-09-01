@@ -1,5 +1,7 @@
 RxAndroid adds the minimum classes to RxJava that make writing reactive components in Android applications easy and hassle-free.
 
+# Extensions
+
 Since it cannot provide every type of binding to Android in one place, a variety of third-party add-ons are available to fill in the gaps:
 
  * [RxLifecycle](https://github.com/trello/RxLifecycle) - Lifecycle handling APIs for Android apps using RxJava
@@ -9,3 +11,38 @@ Since it cannot provide every type of binding to Android in one place, a variety
  * [rx-preferences](https://github.com/f2prateek/rx-preferences) - Reactive SharedPreferences for Android
 
 *Note: this list is not for libraries which simply use RxJava to expose observables but for specifically those which aim to make interacting with Android APIs reactive.*
+
+# Upgrading
+
+The move from 0.25.0 to 1.x is a big one; here's an overview of what can be done (from [here](http://blog.danlew.net/2015/09/01/how-to-upgrade-to-rxandroid-10/)).
+
+## RxAndroid
+
+**`AndroidSchedulers`** is all that remains in [RxAndroid](https://github.com/ReactiveX/RxAndroid), though some method signatures have changed.
+
+## Moved
+
+**`WidgetObservable`** and **`ViewObservable`** have been rolled into (and improved in) [RxBinding](https://github.com/JakeWharton/RxBinding).
+
+**`LifecycleObservable`** has been moved to [RxLifecycle](https://github.com/trello/RxLifecycle). In addition, they've gone through a fairly extensive behavior refactor, so make sure to check the changelogs.
+
+**`ContentObservable.fromSharedPreferencesChanges()`** has been moved (and improved) by [rx-preferences](https://github.com/f2prateek/rx-preferences).
+
+## Orphaned
+
+The rest of **`ContentObservable`** has yet to make the move. This could be a good project for someone looking to do some open source work!
+
+## Removed
+
+**`AppObservable`** and its bind methods have been completely eradicated. There were a number of problems with it:
+
+1. It tried to auto-unsubscribe, but it would only do so if the sequence emitted an item *after* the `Activity` or `Fragment` paused. As a consequence, sequences that never end might never unsubscribe.
+1. It was designed to defend against notifications after pause, but it appears that bug only occurred due to [a subtle logic issue](https://github.com/ReactiveX/RxAndroid/issues/214) in the `HandlerScheduler`.
+1. It automatically called `observeOn(AndroidSchedulers.mainThread())`, whether you wanted it or not.
+
+In other words: it didn't do what it claimed to do, it was overly defensive, and it had undesirable side effects.
+
+When removing it, make sure to:
+
+1. Use manual `Subscription` handling (or [RxLifecycle](https://github.com/trello/RxLifecycle)) to unsubscribe from the sequence properly.
+1. Check whether you need to add `observeOn(AndroidSchedulers.mainThread())` to the sequence.
