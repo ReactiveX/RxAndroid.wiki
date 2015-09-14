@@ -32,6 +32,8 @@ The move from 0.25.0 to 1.x is a big one; here's an overview of what can be done
 
 The rest of **`ContentObservable`** has yet to make the move. This could be a good project for someone looking to do some open source work!
 
+`ReactiveDialog` has not been moved to a new project.
+
 ## Removed
 
 **`AppObservable`** and its bind methods have been completely eradicated. There were a number of problems with it:
