@@ -10,6 +10,7 @@ Since it cannot provide every type of binding to Android in one place, a variety
  * [Android-ReactiveLocation](https://github.com/mcharmas/Android-ReactiveLocation) - Library that wraps location play services API boilerplate with a reactive friendly API.
  * [rx-preferences](https://github.com/f2prateek/rx-preferences) - Reactive SharedPreferences for Android
  * [RxFit](https://github.com/patloew/RxFit) - Reactive Fitness API Library for Android
+ * [RxWear](https://github.com/patloew/RxWear) - Reactive Wearable API Library for Android
 
 *Note: this list is not for libraries which simply use RxJava to expose observables but for specifically those which aim to make interacting with Android APIs reactive.*
 
