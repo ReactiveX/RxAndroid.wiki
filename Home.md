@@ -12,6 +12,7 @@ Since it cannot provide every type of binding to Android in one place, a variety
  * [RxFit](https://github.com/patloew/RxFit) - Reactive Fitness API Library for Android
  * [RxWear](https://github.com/patloew/RxWear) - Reactive Wearable API Library for Android
  * [RxPermissions](https://github.com/tbruyelle/RxPermissions) - Android runtime permissions powered by RxJava
+ * [RxNotification](https://github.com/pucamafra/RxNotification) - Easy way to register, remove and manage notifications using RxJava
 
 *Note: this list is not for libraries which simply use RxJava to expose observables but for specifically those which aim to make interacting with Android APIs reactive.*
 
