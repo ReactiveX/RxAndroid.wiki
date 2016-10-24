@@ -15,6 +15,7 @@ Since it cannot provide every type of binding to Android in one place, a variety
  * [RxNotification](https://github.com/pucamafra/RxNotification) - Easy way to register, remove and manage notifications using RxJava
  * [RxClipboard](https://github.com/zsavely/RxClipboard) - RxJava binding APIs for Android clipboard.
  * [RxBroadcast](https://github.com/cantrowitz/RxBroadcast) - RxJava bindings for `Broadcast` and `LocalBroadcast`.
+ * [RxAndroidBle](https://github.com/Polidea/RxAndroidBle) - Reactive library for handling Bluetooth LE devices.
 
 *Note: this list is not for libraries which simply use RxJava to expose observables but for specifically those which aim to make interacting with Android APIs reactive.*
 
