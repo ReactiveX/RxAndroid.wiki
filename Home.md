@@ -7,7 +7,8 @@ Since it cannot provide every type of binding to Android in one place, a variety
  * [RxLifecycle](https://github.com/trello/RxLifecycle) - Lifecycle handling APIs for Android apps using RxJava
  * [RxBinding](https://github.com/JakeWharton/RxBinding) - RxJava binding APIs for Android's UI widgets.
  * [SqlBrite](https://github.com/square/sqlbrite) - A lightweight wrapper around SQLiteOpenHelper and ContentResolver which introduces reactive stream semantics to queries.
- * [Android-ReactiveLocation](https://github.com/mcharmas/Android-ReactiveLocation) - Library that wraps location play services API boilerplate with a reactive friendly API.
+ * [Android-ReactiveLocation](https://github.com/mcharmas/Android-ReactiveLocation) - Library that wraps location play services API boilerplate with a reactive friendly API. (RxJava 1)
+ * [RxLocation](https://github.com/patloew/RxLocation) - Reactive Location APIs Library for Android. (RxJava 2)
  * [rx-preferences](https://github.com/f2prateek/rx-preferences) - Reactive SharedPreferences for Android
  * [RxFit](https://github.com/patloew/RxFit) - Reactive Fitness API Library for Android
  * [RxWear](https://github.com/patloew/RxWear) - Reactive Wearable API Library for Android
