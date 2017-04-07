@@ -1,4 +1,4 @@
-# Tips: RxAndroid And RxJAVA
+# Common use
 
 ## Error:
 compile 'io.reactivex:rxandroid:1.2.1'
