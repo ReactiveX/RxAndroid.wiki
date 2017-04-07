@@ -6,8 +6,8 @@ compile 'io.reactivex:rxandroid:1.2.1'
 <br/>
 compile "io.reactivex.rxjava2:rxjava:2.0.0"
 <br/>
-If Use “RxAndroid1.2.1” ，Auto produce -> rxjava-1.1.6.jar.<br/>
-So explanatory note - > rxjava:2.0.0 <br/>
+ * If Use “RxAndroid1.2.1” ，Auto produce -> rxjava-1.1.6.jar.<br/>
+ * So explanatory note - > rxjava:2.0.0 <br/>
 
 
 -----------------------
