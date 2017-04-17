@@ -19,6 +19,7 @@ Since it cannot provide every type of binding to Android in one place, a variety
  * [RxAndroidBle](https://github.com/Polidea/RxAndroidBle) - Reactive library for handling Bluetooth LE devices.
  * [RxImagePicker](https://github.com/MLSDev/RxImagePicker) - Reactive library for selecting images from gallery or camera.
  * [ReactiveNetwork](https://github.com/pwittchen/ReactiveNetwork) - Reactive library listening network connection state and Internet connectivity (compatible with RxJava1.x and RxJava2.x)
+ * [ReactiveBeacons](https://github.com/pwittchen/ReactiveBeacons) - Reactive library scanning BLE (Bluetooth Low Energy) beacons nearby (compatible with RxJava1.x and RxJava2.x)
 
 *Note: this list is not for libraries which simply use RxJava to expose observables but for specifically those which aim to make interacting with Android APIs reactive.*
 
