@@ -22,6 +22,7 @@ Since it cannot provide every type of binding to Android in one place, a variety
  * [ReactiveBeacons](https://github.com/pwittchen/ReactiveBeacons) - Reactive library scanning BLE (Bluetooth Low Energy) beacons nearby (compatible with RxJava1.x and RxJava2.x)
  * [ReactiveAirplaneMode](https://github.com/pwittchen/ReactiveAirplaneMode) - Reactive library listening airplane mode (compatible with RxJava2.x)
  * [RxDataBinding](https://github.com/oldergod/RxDataBinding) - RxJava2 binding APIs for Android's Data Binding Library.
+ * [RxLocationManager](https://github.com/Zellius/RxLocationManager) - RxJava/RxJava2 wrap around standard Android LocationManager without Google Play Services.
 
 *Note: this list is not for libraries which simply use RxJava to expose observables but for specifically those which aim to make interacting with Android APIs reactive.*
 
