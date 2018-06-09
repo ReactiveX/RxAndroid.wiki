@@ -13,6 +13,7 @@ Since it cannot provide every type of binding to Android in one place, a variety
  * [RxFit](https://github.com/patloew/RxFit) - Reactive Fitness API Library for Android
  * [RxWear](https://github.com/patloew/RxWear) - Reactive Wearable API Library for Android
  * [RxPermissions](https://github.com/tbruyelle/RxPermissions) - Android runtime permissions powered by RxJava
+ * [RxPermission](https://github.com/vanniktech/RxPermission) - Reactive permissions for Android
  * [RxNotification](https://github.com/pucamafra/RxNotification) - Easy way to register, remove and manage notifications using RxJava
  * [RxClipboard](https://github.com/zsavely/RxClipboard) - RxJava binding APIs for Android clipboard.
  * [RxBroadcast](https://github.com/cantrowitz/RxBroadcast) - RxJava bindings for `Broadcast` and `LocalBroadcast`.
