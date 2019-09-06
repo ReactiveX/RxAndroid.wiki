@@ -1,4 +1,4 @@
-``RxAndroid adds the minimum classes to RxJava that make writing reactive components in Android applications easy and hassle-free.
+RxAndroid adds the minimum classes to RxJava that make writing reactive components in Android applications easy and hassle-free.
 
 # Extensions
 Q
