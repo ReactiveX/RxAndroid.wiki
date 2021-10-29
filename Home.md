@@ -1,5 +1,7 @@
 RxAndroid adds the minimum classes to RxJava that make writing reactive components in Android applications easy and hassle-free.
 
+`This page should be edited by owner only!`
+
 # Extensions
 
 Since it cannot provide every type of binding to Android in one place, a variety of third-party add-ons are available to fill in the gaps:
